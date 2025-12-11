@@ -40,7 +40,6 @@ def get_IP():
     return ip
 
 
-#################################
 def get_mask():
     count = 0
     print('Please enter a mask')
@@ -81,7 +80,6 @@ def cidr_mask():
         count = 1
     cidr = 8 * count + right_left_mask()
     return cidr
-
 
 
 def write_to_file():
