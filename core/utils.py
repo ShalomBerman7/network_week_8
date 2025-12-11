@@ -83,8 +83,6 @@ def cidr_mask():
     return cidr
 
 
-print(cidr_mask())
-
 
 def write_to_file():
     file = open('subnet_info_192.168.10.130_212797740.txt', 'w')
